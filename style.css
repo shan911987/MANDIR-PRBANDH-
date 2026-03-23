@@ -1,0 +1,59 @@
+body {
+margin: 0;
+background: skyblue;
+font-family: Arial;
+font-weight: bold;
+}
+
+.app {
+width: 100%;
+min-height: 100vh;
+background: orange;
+border: 5px solid black;
+padding: 10px;
+box-sizing: border-box;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.temple-img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+}
+
+input, select {
+width: 100%;
+padding: 10px;
+margin: 5px 0;
+}
+
+button {
+background: black;
+color: white;
+padding: 8px;
+margin: 5px 0;
+border: none;
+cursor: pointer;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 10px;
+}
+
+th, td {
+border: 1px solid black;
+padding: 5px;
+text-align: center;
+font-size: 12px;
+}
+
+.hidden {
+display: none;
+}

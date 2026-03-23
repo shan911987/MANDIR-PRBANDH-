@@ -1,0 +1,104 @@
+<body>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मंदिर दान प्रबंधन</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<div class="app">
+
+<header>
+<h1>🛕 मंदिर दान प्रबंधन</h1>
+
+<div>
+<button onclick="toggleLogin()">🔐 Login</button>
+<button onclick="logout()" id="logoutBtn">🚪 Logout</button>
+</div>
+
+</header>
+
+ class="temple-img">
+
+<!-- Login Box -->
+<div id="loginBox" class="hidden">
+<input type="text" id="username" placeholder="यूजर नेम">
+<input type="password" id="password" placeholder="पासवर्ड">
+<button onclick="login()">Login</button>
+</div>
+
+<h2>वर्ष और पिछला बैलेंस</h2>
+
+<select id="year"></select>
+<input type="number" id="prevBalance" placeholder="पिछला बैलेंस">
+<button onclick="setPrevBalance()">सेव करें</button>
+
+<h2>दान एंट्री</h2>
+
+<input type="text" id="name" placeholder="भक्त का नाम">
+
+<select id="month">
+<option>जनवरी</option><option>फरवरी</option><option>मार्च</option>
+<option>अप्रैल</option><option>मई</option><option>जून</option>
+<option>जुलाई</option><option>अगस्त</option><option>सितंबर</option>
+<option>अक्टूबर</option><option>नवंबर</option><option>दिसंबर</option>
+</select>
+
+<input type="number" id="amount" placeholder="दान राशि">
+<button onclick="addDonation()">➕ जोड़ें</button>
+
+<h2>खर्च एंट्री</h2>
+
+<input type="text" id="expenseDetail" placeholder="खर्च विवरण">
+<input type="number" id="expenseAmount" placeholder="खर्च राशि">
+
+<select id="expenseMonth">
+<option>जनवरी</option><option>फरवरी</option><option>मार्च</option>
+<option>अप्रैल</option><option>मई</option><option>जून</option>
+<option>जुलाई</option><option>अगस्त</option><option>सितंबर</option>
+<option>अक्टूबर</option><option>नवंबर</option><option>दिसंबर</option>
+</select>
+
+<button onclick="addExpense()">➖ खर्च जोड़ें</button>
+
+<h2>दान रिकॉर्ड</h2>
+<table>
+<thead>
+<tr>
+<th>नाम</th>
+<th>महीना</th>
+<th>राशि</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="donationList"></tbody>
+</table>
+
+<h2>खर्च रिकॉर्ड</h2>
+<table>
+<thead>
+<tr>
+<th>विवरण</th>
+<th>महीना</th>
+<th>राशि</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="expenseList"></tbody>
+</table>
+
+<h2>टोटल</h2>
+
+<p>पिछला बैलेंस: ₹ <span id="showPrev">0</span></p>
+<p>कुल दान: ₹ <span id="totalDonation">0</span></p>
+<p>कुल खर्च: ₹ <span id="totalExpense">0</span></p>
+<p>शेष राशि: ₹ <span id="balance">0</span></p>
+
+<button onclick="changePassword()">🔑 पासवर्ड बदलें</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
